@@ -1,4 +1,4 @@
-name: Ejecucion Manual
+name: Ejecucion manual
 
 on: workflow_dispatch
 jobs:
@@ -9,5 +9,5 @@ jobs:
       - name: Mostrar 1
         run: echo "Ejecutando mi primer workflow Manual"
       - name: Mostrar 2
-        run: echo "Aprendiendo Clound y Devops"  
+        run: echo "Aprendiendo Cloud y DevOps"  
 
