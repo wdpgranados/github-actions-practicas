@@ -6,8 +6,8 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Mostrar
+      - name: Mostrar 1
         run: echo "Ejecutando mi primer workflow Manual"
-      - name: Mostrar
+      - name: Mostrar 2
         run: echo "Aprendiendo Clound y Devops"  
 
