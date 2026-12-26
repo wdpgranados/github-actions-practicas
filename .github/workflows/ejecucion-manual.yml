@@ -7,7 +7,7 @@ jobs:
 
     steps:
       - name: Mostrar
-        run: "Ejecutando mi primer workflow Manual"
+        run: echo "Ejecutando mi primer workflow Manual"
       - name: Mostrar
-        run: "Aprendiendo Clound y Devops"  
+        run: echo "Aprendiendo Clound y Devops"  
 
