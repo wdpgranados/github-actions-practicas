@@ -1,0 +1,13 @@
+name: Ejecucion Manual
+
+on: workflow_dispatch
+jobs:
+  prueba_manual:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Mostrar
+        run: "Ejecutando mi primer workflow Manual"
+      - name: Mostrar
+        run: "Aprendiendo Clound y Devops"  
+
