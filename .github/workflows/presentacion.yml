@@ -7,11 +7,11 @@ jops:
     runs-on: ubuntu-latest
 
     steps:
-      -name: Mostrar nombre
+      - name: Mostrar nombre
       run: echo "William Granados"
     steps:
-      -name: Nombre Proyecto
+      - name: Nombre Proyecto
       run: echo "WI-TI"
     steps:
-      -name: Mostrar Mensaje
+      - name: Mostrar Mensaje
       run: echo "Estoy aprendiendo GitHub Actions"
