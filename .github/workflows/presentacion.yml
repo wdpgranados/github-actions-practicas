@@ -1,15 +1,18 @@
-
 name: Mi segundo workflow
 
 on: push
 
-jobs: 
+jobs:
   presentacion:
     runs-on: ubuntu-latest
+
     steps:
-      - name: Mostrar nombre
+      - name: Mostrar Nombre
         run: echo "William Granados"
       - name: Nombre Proyecto
-        run: echo "WI-TI"
-      - name: Mostrar Mensaje
-        run: echo "Estoy aprendiendo GitHub Actions"
+        run: echo "WI TI"
+      - name: Mensaje 
+        run: echo "Estoy Aprendiendo GitHub Action"
+
+        
+  
