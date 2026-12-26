@@ -11,7 +11,7 @@ jops:
       run: echo "William Granados"
     steps:
       -name: Nombre Proyecto
-      run: WI-TI
+      run: echo "WI-TI"
     steps:
       -name: Mostrar Mensaje
-      run: Estoy aprendiendo GitHub Actions
+      run: echo "Estoy aprendiendo GitHub Actions"
