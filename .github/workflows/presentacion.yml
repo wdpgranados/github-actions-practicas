@@ -8,11 +8,11 @@ jobs:
 
     steps:
       - name: Mostrar Nombre
-        run: echo "William Granados"
+        run: echo "William granados"
       - name: Nombre Proyecto
-        run: echo "WI TI"
+        run: echo "WI-TI"
       - name: Mensaje 
-        run: echo "Estoy Aprendiendo GitHub Action"
+        run: echo "Estoy aprendiendo GitHub Actions"
 
         
   
